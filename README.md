@@ -36,6 +36,7 @@ Please check the <a href="https://github.com/tobiasbueschel/awesome-WebAR/blob/m
 - [WebXR Device API](https://github.com/immersive-web/webxr) - The current standard for WebAR/WebVR experiences.
 - [jeelizAR](https://github.com/jeeliz/jeelizAR) - JavaScript object detection library for AR using convolutional neural networks.
 - [jeelizFaceFilter](https://github.com/jeeliz/jeelizFaceFilter) - Javascript/WebGL lightweight face tracking library designed for augmented reality webcam filters.
+- [Live Tracker](https://hopop.dev/?src=dir-awesome-webar) - Image tracking for the web with a hosted dashboard and a free plan.
 - [three.ar.js](https://github.com/google-ar/three.ar.js) - A helper three.js library for building AR web experiences that run in WebARonARKit and WebARonARCore.
 - [threex.webar](https://github.com/jeromeetienne/threex.webar) - three.js extensions for Augmented Reality.
 - [exokit](https://github.com/webmixedreality/exokit) - Native VR/AR/XR engine for JavaScript.
